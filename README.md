@@ -29,55 +29,55 @@ Canon-R52-Photo-LUTs/
 
 ### 一、专属定制人像风格（2 款）
 
-| LUT 名称（`luts/*.cube` & `cache/*.BIN`） | 风格特点与适用场景 |
-|---|---|
-| `MixMico Look - Portrait Film` | 低反差柔光、雾面清冷雾霾蓝灰阴影、去黄冷白粉透瓷感肤色（室内柔光/阴天人像） |
-| `Yuzu Look - Portrait Film` | 浓郁雾面橄榄炭灰暗部抬升、克制雾白高光、温润象牙瓷感肤色与深邃丝绒漆红（和风/复古情绪人像） |
+| 序号 | LUT 名称（`luts/*.cube` & `cache/*.BIN`） | 影调与色彩特征 | 适用场景 |
+|---:|---|---|---|
+| **1** | `MixMico Look - Portrait Film` | 低反差柔光、暗部雾面微抬带清冷雾霾蓝灰、去黄气冷白粉透瓷感肤色、高光奶油柔滑 | 室内柔光/阴天清冷感人像、私房 |
+| **2** | `Yuzu Look - Portrait Film` | 浓郁雾面橄榄炭灰暗部抬升（发丝不死黑）、克制雾白纸基高光、温润象牙瓷感肤色、深邃丝绒漆红 | 日系和风/复古情绪人像、室内暗调 |
 
 ### 二、富士数码机内模拟 & 富士物理光谱胶片（10 款）
 
-| LUT 名称 | 风格特点 | 上游来源 |
-|---|---|---|
-| `Fuji NC - Classic Neg` | **NC 经典负片** — 暗部微青、绿偏冷、红偏暖橘，街拍氛围感强 | `abpy/FujifilmCameraProfiles` |
-| `Fuji CC - Classic Chrome` | **CC 经典正片** — 纪实低饱和、高反差克制、天空微青 | `abpy/FujifilmCameraProfiles` |
-| `Fuji NN - Nostalgic Neg` | **NN 怀旧负片** — 暖调琥珀高光、柔和怀旧胶片画册感 | `abpy/FujifilmCameraProfiles` |
-| `Fuji RA - Reala Ace` | **RA** — 自然忠实又带胶片立体感，日常人像风光全能 | `abpy/FujifilmCameraProfiles` |
-| `Fuji CN - Pro 400H` | **物理光谱 Pro 400H**（配 Crystal Archive 相纸）— 日系清透柔调粉彩人像 | `SpektraLab` / `spektrafilm` |
-| `Fuji CN - Superia 400` | **物理光谱 Superia 400** — 经典日系生活彩负、自然微绿暗影 | `SpektraLab` / `spektrafilm` |
-| `Fuji Cine - Eterna 250D` | **物理光谱 Eterna 250D**（配 2383 拷贝）— 柔和电影肤色与沉稳暗部 | `SpektraLab` / `spektrafilm` |
-| `Fuji E6 - Velvia 50` | **物理光谱 Velvia 50** — 高饱和浓郁反差、宝石蓝天与翠绿风光 | `SpektraLab` / `spektrafilm` |
-| `Fuji E6 - Provia 100F` | **物理光谱 Provia 100F** — 专业标准反转片、色彩准确干净通透 | `SpektraLab` / `spektrafilm` |
-| `Fuji BW - Acros 100 II` | **物理光谱 Acros 100 II** — 细腻银盐黑白过渡与深邃干净黑位 | `SpektraLab` / `spektrafilm` |
+| 序号 | LUT 名称 | 影调与色彩特征 | 适用场景 | 上游来源 |
+|---:|---|---|---|---|
+| **3** | `Fuji NC - Classic Neg` | 富士经典负片：高反差、暗部微青、绿偏冷青、红偏暖橘，街拍氛围感极强 | 城市街拍、人文纪实、日常扫街 | `abpy/FujifilmCameraProfiles` |
+| **4** | `Fuji CC - Classic Chrome` | 富士经典正片：低饱和克制、硬朗纪实反差、天空微青、质感高级耐看 | 纪实摄影、建筑、阴天/晴天人文 | `abpy/FujifilmCameraProfiles` |
+| **5** | `Fuji NN - Nostalgic Neg` | 富士怀旧负片：暖琥珀高光、复古柔润暗部、温暖胶片画册感 | 夕阳人像、室内咖啡馆、复古暖调 | `abpy/FujifilmCameraProfiles` |
+| **6** | `Fuji RA - Reala Ace` | 富士最新全能模拟：色彩还原忠实通透、立体反差平衡、肤色自然耐看 | 日常挂机全能、旅拍、人像与风光 | `abpy/FujifilmCameraProfiles` |
+| **7** | `Fuji CN - Pro 400H` | 物理光谱日系神卷（配 Crystal Archive 相纸）：柔和粉彩、清透微青绿调、高光宽容度极佳 | 日系清透人像、婚纱、晴天逆光 | `SpektraLab` / `spektrafilm` |
+| **8** | `Fuji CN - Superia 400` | 物理光谱日常彩负：经典富士暗部微绿影、高饱和生动色彩、浓厚胶片生活味 | 街头随拍、旅行记录、日常扫街 | `SpektraLab` / `spektrafilm` |
+| **9** | `Fuji Cine - Eterna 250D` | 物理光谱富士电影负片（配 2383 拷贝）：柔和柔滑的高光与肤色、沉稳电影暗部 | 电影感人像、阴天/散射光叙事 | `SpektraLab` / `spektrafilm` |
+| **10** | `Fuji E6 - Velvia 50` | 物理光谱传奇反转片：极高饱和度与浓郁反差、宝石蓝天空与翠绿山川、强烈胶片通透感 | 自然风光、日出日落、花卉建筑 | `SpektraLab` / `spektrafilm` |
+| **11** | `Fuji E6 - Provia 100F` | 物理光谱标准专业反转片：色彩极其准确干净、对比利落通透、无偏色 | 万能风光、商业静物、建筑与人像 | `SpektraLab` / `spektrafilm` |
+| **12** | `Fuji BW - Acros 100 II` | 物理光谱细腻黑白银盐：极细影调过渡、深邃干净黑位、高光通透立体 | 建筑几何、静物、精致人像黑白 | `SpektraLab` / `spektrafilm` |
 
 ### 三、柯达 & 伊尔福物理光谱胶片（12 款）
 
-| LUT 名称 | 风格特点 | 上游来源 |
-|---|---|---|
-| `Kodak CN - Portra 400` | **Minilab 65³ 实测标定 Portra 400** — 全能人像天花板，温润肤色与奶油高光 | `SpektraLab` / `spektrafilm` |
-| `Kodak CN - Portra 160` | **物理光谱 Portra 160** — 细腻清淡柔和粉调，晴天人像/婚纱 | `SpektraLab` / `spektrafilm` |
-| `Kodak CN - Portra 800` | **物理光谱 Portra 800** — 色彩更浓郁饱满、暗光与暖灯张力突出 | `SpektraLab` / `spektrafilm` |
-| `Kodak CN - Gold 200` | **物理光谱 Gold 200** — 阳光暖金复古色调、假日午后氛围 | `SpektraLab` / `spektrafilm` |
-| `Kodak CN - Ektar 100` | **物理光谱 Ektar 100** — 鲜艳锐利高反差、深邃红蓝风光彩负 | `SpektraLab` / `spektrafilm` |
-| `Kodak Cine - Vision3 250D` | **物理光谱 Vision3 250D**（+2383）— 好莱坞日光电影负片质感 | `SpektraLab` / `spektrafilm` |
-| `Kodak Cine - Vision3 500T` | **物理光谱 Vision3 500T**（+2383）— 钨丝灯冷青夜戏电影感 | `SpektraLab` / `spektrafilm` |
-| `Kodak Cine - Vision3 50D` | **物理光谱 Vision3 50D**（+2383）— 强光下极致纯净扎实的电影日光卷 | `SpektraLab` / `spektrafilm` |
-| `Kodak E6 - Ektachrome 100` | **物理光谱 Ektachrome 100** — 清冷微蓝现代杂志质感反转片 | `SpektraLab` / `spektrafilm` |
-| `Kodak K14 - Kodachrome 64` | **物理光谱 Kodachrome 64** — 传奇纪实反转片、深沉红黄与冷石板绿 | `SpektraLab` / `spektrafilm` |
-| `Kodak BW - Tri-X 400` | **物理光谱 Tri-X 400** — 经典硬朗 S 曲线新闻纪实黑白 | `SpektraLab` / `spektrafilm` |
-| `Ilford BW - HP5 Plus 400` | **物理光谱 HP5 Plus 400** — 宽容度极佳、灰阶温润耐看的英伦黑白 | `SpektraLab` / `spektrafilm` |
+| 序号 | LUT 名称 | 影调与色彩特征 | 适用场景 | 上游来源 |
+|---:|---|---|---|---|
+| **13** | `Kodak CN - Portra 400` | **Minilab 65³ 实测标定**人像天花板：最自然温润的亚洲/多肤色还原、奶油高光、柔和低反差 | 全能人像首选、家庭旅拍、自然光 | `SpektraLab` / `spektrafilm` |
+| **14** | `Kodak CN - Portra 160` | 比 Portra 400 更细腻清淡、高光更柔和、极低饱和优雅粉调 | 晴天户外人像、婚纱、柔和静物 | `SpektraLab` / `spektrafilm` |
+| **15** | `Kodak CN - Portra 800` | 色彩更浓郁饱满、暗部更有张力、暖光氛围感突出 | 室内弱光、黄昏蓝调、夜景人像 | `SpektraLab` / `spektrafilm` |
+| **16** | `Kodak CN - Gold 200` | 经典消费级暖金负片：阳光暖黄基调、怀旧假日氛围、肤色健康温暖 | 晴天出游、复古海边、金色午后 | `SpektraLab` / `spektrafilm` |
+| **17** | `Kodak CN - Ektar 100` | 色彩最鲜艳锐利的彩负：深邃红蓝密度、高反差、媲美反转片的冲击力 | 城市建筑、风光、鲜艳静物/汽车 | `SpektraLab` / `spektrafilm` |
+| **18** | `Kodak Cine - Vision3 250D` | 好莱坞日光电影负片（配 2383 拷贝）：扎实电影暗部、自然厚重肤色、极佳高光滚落 | 电影感日常、剧照风人像、日光街拍 | `SpektraLab` / `spektrafilm` |
+| **19** | `Kodak Cine - Vision3 500T` | 好莱坞钨丝灯电影负片（配 2383 拷贝）：偏冷青氛围底色配暖黄高光，极具电影夜戏味 | 夜景霓虹、室内暖灯、蓝调时刻 | `SpektraLab` / `spektrafilm` |
+| **20** | `Kodak Cine - Vision3 50D` | 超低感日光电影卷（配 2383 拷贝）：极致纯净通透、色彩饱满扎实、强光下层次惊人 | 大晴天强光户外、风光、电影剧照 | `SpektraLab` / `spektrafilm` |
+| **21** | `Kodak E6 - Ektachrome 100` | 现代专业反转片：清冷微蓝高光、干净利落反差、现代时尚杂志质感 | 时尚人像、现代建筑、冰雪与晴空 | `SpektraLab` / `spektrafilm` |
+| **22** | `Kodak K14 - Kodachrome 64` | 传奇纪实反转片：标志性深沉红黄与冷石板绿、厚重国家地理历史质感 | 复古纪实、旅行人文、老街建筑 | `SpektraLab` / `spektrafilm` |
+| **23** | `Kodak BW - Tri-X 400` | 纪实黑白传奇：硬朗经典 S 曲线反差、浓郁暗部与明亮高光、新闻纪实张力 | 街头人文、纪实抓拍、情绪人像 | `SpektraLab` / `spektrafilm` |
+| **24** | `Ilford BW - HP5 Plus 400` | 经典英伦宽容度黑白：比 Tri-X 灰阶更丰富柔和、暗部细节保留极好、耐看温和 | 日常黑白纪实、大光比室内、肖像 | `SpektraLab` / `spektrafilm` |
 
 ### 四、理光 GR 系列 & 电影/爱克发风格（8 款）
 
-| LUT 名称 | 风格特点 | 上游来源 |
-|---|---|---|
-| `Ricoh PF - Positive Film` | **理光正片** — 浓郁深钴蓝与厚重街头高反差 | `yunmin311/nikon-np3-recipes` |
-| `Ricoh NF - Negative Film` | **理光负片** — 柔和褪色低饱和、松弛日常暖调 | `yunmin311/nikon-np3-recipes` |
-| `Ricoh BB - Bleach Bypass` | **理光银保留** — 极低饱和金属冷峻高反差电影感 | `yunmin311/nikon-np3-recipes` |
-| `Ricoh BW - Hi-Contrast BW` | **理光高对比黑白** — 森山大道式深邃墨黑位 + 橘滤压暗天空 | 本仓库原创调校 |
-| `Agfa CN - Vista 200` | **爱克发 Vista 200** — 轻快透亮、红绿鲜活复古街头风 | RawTherapee / `cedeber/hald-clut` |
-| `CineStill Cine - 800T Night` | **CineStill 800T 夜景** — 钨丝灯冷青暗部 + 暖琥珀高光与肤色保护 | 本仓库原创调校 |
-| `Cine Look - Teal Orange` | **好莱坞石油青橙** — 克制青蓝阴影配通透暖肤色 | 本仓库原创调校 |
-| `Cine Look - Black Gold` | **黑金电影** — 深邃暗部 + 暖金/暖红高光，适合城市夜景与车流 | 本仓库原创调校 |
+| 序号 | LUT 名称 | 影调与色彩特征 | 适用场景 | 上游来源 |
+|---:|---|---|---|---|
+| **25** | `Ricoh PF - Positive Film` | 理光 GR 招牌正片：浓郁高反差、深钴蓝天空与厚重红黄、极强街头胶片冲击力 | 扫街、强光光影、高反差人文 | `yunmin311/nikon-np3-recipes` |
+| **26** | `Ricoh NF - Negative Film` | 理光 GR 负片：柔和褪色低饱和、轻微泛黄暖调、松弛日常感 | 日常随拍、生活记录、阴天街景 | `yunmin311/nikon-np3-recipes` |
+| **27** | `Ricoh BB - Bleach Bypass` | 理光漂白旁路：极低饱和、金属冷硬高反差、冷峻电影工业质感 | 阴雨天、建筑废墟、情绪/赛博街拍 | `yunmin311/nikon-np3-recipes` |
+| **28** | `Ricoh BW - Hi-Contrast BW` | 理光森山大道高对比黑白：极深墨黑底色 + 橘滤压暗天空、凌厉视觉冲击 | 强光影几何、极简街头、抓拍 | 本仓库原创调校 |
+| **29** | `Agfa CN - Vista 200` | 经典爱克发彩负：轻快透亮、红与绿鲜活讨喜、淡淡日系复古小清新 | 日常街拍、晴天公园、胶片感生活照 | RawTherapee / `cedeber/hald-clut` |
+| **30** | `CineStill Cine - 800T Night` | 夜景冷青暖橘电影调：专为城市夜灯/霓虹优化、肤色保护自然、暗部深邃干净 | 夜间扫街、霓虹灯牌、便利店夜拍 | 本仓库原创调校 |
+| **31** | `Cine Look - Teal Orange` | 好莱坞 2383 石油青橙：克制石油青冷背景配通透暖肤色、视觉立体分离感强 | 电影感人像、城市夜景、旅拍大片 | 本仓库原创调校 |
+| **32** | `Cine Look - Black Gold` | 黑金质感调色：压低非暖色饱和、突出暗部深黑与金色/暖红高光 | 城市夜景、车流建筑、高端质感静物 | 本仓库原创调校 |
 
 ---
 
