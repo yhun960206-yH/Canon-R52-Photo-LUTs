@@ -1,21 +1,32 @@
-24ad4f916bedf8819284dba9048b3dfcc4cdb7891242fefae5b0d4e6cd0f5944  luts/Agfa Vista 200.cube
-73837fe5e22e3ee5c1e72333f701ac47d00289d93383ad36d8933f1ee2a7eda6  luts/CC Fuji Classic Chrome.cube
-f4f50c76ff6d6d576ae3a282da9b261815c9fe3527ebf14f810f2f29e7699e00  luts/Cine Black Gold.cube
-752fca2d2653a4b826f73861a6c575e2bc0753f39bacdf497f119472451ec24b  luts/Cine Teal Orange.cube
-aea62700be3820ac4b30d27fca80fd8d353f8f0de59a60c0915e957c77704771  luts/CineStill 800T Night.cube
-61a3f20256a5fe6b02aad0d63cdf010bdcacbe489bf98affa20b696d443b91b1  luts/Fuji Eterna.cube
-1241a3017c59208e459726c960b4c8261058f7103d4f1b53efabeb97a59868ec  luts/Fuji Superia 400.cube
-9613bbb14136a81a2af3ebe48266b859b99ef41cd13690a329fcfe13e6c1e0f9  luts/Kodak Ektar 100.cube
-0bbb71c786234a646ff2fd6a324e05f322a7decb0d641ccf1243aa328227d2d0  luts/Kodak Gold 200.cube
-c8d0d82598fcc964a6d9e274726c521dddcee4b6a0267ff0d4b321b763ea3cea  luts/Kodak Kodachrome 64.cube
-86ecd79cb2a804afdf3da65b0fc32a592e05ab5c9bfdcca303bcbb16ac9e94a7  luts/Kodak Portra 160.cube
-5e9991a05d3117d9ad08735df1a18eea52469f122f53c75f576308f660232e29  luts/Kodak Portra 400.cube
-dd734876c7b55cb215a7e9df62d897caf57b6cab1e017318724b525b8a71008b  luts/Kodak Portra 800.cube
-8ef55af6b4433c1b9aacb4c1f8776e0eac1870e3d60dc64261111f725d5ae888  luts/Kodak Tri-X 400 BW.cube
-797e4848614eea616743fc2997f146857f62c408c678c33b0c12269e6c3d4012  luts/NC Fuji Classic Neg.cube
-674d2d3db0e68677dd97b936fb0266e865af2b9499bd91e0a586166c9e533a3c  luts/NN Fuji Nostalgic Neg.cube
-e560d4c40b34b5f19d0c7051f006fb5014969ab819e163f8fd71576d51fa4789  luts/RA Fuji Reala Ace.cube
-80c29967be972a0f0fcc1f48c24be23d9c0af0754caff9628c6c45a94bf458f9  luts/Ricoh Bleach Bypass.cube
-c1125bd20e7961b2ff45cd003112247b56a72d23c87baae54d539b40556c2063  luts/Ricoh Hi-Contrast BW.cube
-964953567af3071f33da949e038ea83c20ffe274817ce5bca387c3b949083d08  luts/Ricoh Negative Film.cube
-79ca3df508d8474f41ba2b0f6cb28f3b62fa4e18c4eb0bd723a5a07cf1b4fa7b  luts/Ricoh Positive Film.cube
+8503cc18be464915a272562b07d3574ce4ad9f3f33308dd6b49e004a040d3931  luts/Agfa CN - Vista 200.cube
+8bd41d9efc0b259e8a599c19cebfd5cd453d1495f9cb4927f673fe378142e9a2  luts/Cine Look - Black Gold.cube
+85602195e1845e4b24a7fcb51e98543e3dabe71b73186e38daba675a098a4047  luts/Cine Look - Teal Orange.cube
+9911c96e75702aecec773b428fd42b497de840200c4c2d1846dbadf22d22fd0d  luts/CineStill Cine - 800T Night.cube
+bdb04e3164a27af0e005a2fe209da13073778e9ff3aabcf1cebb9560c4364ef8  luts/Fuji BW - Acros 100 II.cube
+da6626c522272504a4e53da89c66a0c087da8ad4d5f87c7d46517c51b2653cc4  luts/Fuji CC - Classic Chrome.cube
+f5b93c2dbeaf68ab4c5b973d572c3c6b38db779ee2c09613ec4282e3612a0712  luts/Fuji CN - Pro 400H.cube
+17ae06d1a8c072fba3c8763dd9132e0dd9fa35cb4d68ace4b5d37c9ab3d291d3  luts/Fuji CN - Superia 400.cube
+768ec2094ad1b08921ae55c584b30ca91fa6279ddfc10621660691716c839a02  luts/Fuji Cine - Eterna 250D.cube
+aad074b64db09cc644b4aa4d6fe758666eeab93e3382ff8aab5fb35851d6e994  luts/Fuji E6 - Provia 100F.cube
+708faaac22aca47d2615b19aeff8939a76aa4a3f0ddba2ed0a1d904e39a9de90  luts/Fuji E6 - Velvia 50.cube
+ca5612216348ab1ef425548fca67ea38851b4dadd66c7c103c34e6fd0b1d78c1  luts/Fuji NC - Classic Neg.cube
+8ad041709925c28aedcefc2ad76d10d4fc4f460e095528e797d2494ee5bd8f85  luts/Fuji NN - Nostalgic Neg.cube
+2032b2f1f12cef3f05b78ed40277b69e819a1f838331cd0cfdf35b0d3155e707  luts/Fuji RA - Reala Ace.cube
+e28fdd22cb41fd8c33356840fbbe63ba2c88907ee1c687f233e62e76ca020141  luts/Ilford BW - HP5 Plus 400.cube
+7e5883b291897ba2b435c10c31f4d5157e5f644fb2dd75276cdfa1d83421c594  luts/Kodak BW - Tri-X 400.cube
+99bd14c4321352449fc8f11ca523ced6268f9fbea8ab42aef980522e8cd9ae1a  luts/Kodak CN - Ektar 100.cube
+d80e9b3c7600e5aa72f2efe0fef0e92c2b80220ba9560c16378f723bc5375c98  luts/Kodak CN - Gold 200.cube
+e0077b761f4628664f515208efc0bf1d59b33643ac7622c16de28440b5ffb93f  luts/Kodak CN - Portra 160.cube
+70a6864e66173b82d8ffe40644451a3ced641689047c244a531e10848200e802  luts/Kodak CN - Portra 400.cube
+b3b290324e140b5501e13e553852cecc593844eef6f713da08b1b0c33745c390  luts/Kodak CN - Portra 800.cube
+c71743341e3808e744fedd3891afed7579d9ee4203f79b55b4aa3bd9d4f8efb4  luts/Kodak Cine - Vision3 250D.cube
+5cbf408636bb58cac646de28b599053e1d326b8c1d5ff778554b3c057b0e20ee  luts/Kodak Cine - Vision3 500T.cube
+415df9abf755874833fd390afa0266b5de1c86d5dd04271df59dd404a0e7e058  luts/Kodak Cine - Vision3 50D.cube
+d2e2aff325bd301e63f11e5b1eea2eeb043ce064cb36d6f620b4633f0f3e4903  luts/Kodak E6 - Ektachrome 100.cube
+2ddb599243f0f04da1f4b7692cc2345e2198a27c7a6892a4612c0948827ffd2f  luts/Kodak K14 - Kodachrome 64.cube
+e477895eebe78233ed3ad5dedd171e302288061b07f311ff0bf32729f3b4b9b6  luts/MixMico Look - Portrait Film.cube
+b41550bff997cdc2f4e3bd370cf2d8d313baaf5e06fefd01fad1dfd2ef59fe07  luts/Ricoh BB - Bleach Bypass.cube
+29ba5b55418cbdb09864ef292e01ef2c241fbd78909fbf98b9fbeab5aaaa9360  luts/Ricoh BW - Hi-Contrast BW.cube
+19aad8f59c7318eb8f72419e507757dfcd1fad762dc4311e6d0439a03734a955  luts/Ricoh NF - Negative Film.cube
+efbbf3853702a8bf938c40b94708ed44197771793d12b90a8aecd244b0d1eb3f  luts/Ricoh PF - Positive Film.cube
+6bad90861ccdb1a0f373b437145cadbb76c598e46f1ad819cab101d7fc3c3854  luts/Yuzu Look - Portrait Film.cube

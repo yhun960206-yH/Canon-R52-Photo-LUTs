@@ -2,3 +2,9 @@
 Thumbs.db
 desktop.ini
 sources/
+tools/out_v2/
+tools/visual_checks/
+tools/raw_cache/
+tools/*_audit.json
+tools/v4_*.json
+tools/out_v4/
