@@ -29,4 +29,4 @@ a5e665c3a87f865cc67611a9264a16976ec8b07f1ea94398619bbe4c7d38d531  cache/Kodak E6
 11e9f8f0bf63548e71866154b864af8a1fcc8cb6aa02905d45d0c1cbdaae4dc4  cache/Ricoh BW - Hi-Contrast BW.BIN
 c446abcccedcf201de5ab1754fef28222620991bea640e7bc672d210a545a4ee  cache/Ricoh NF - Negative Film.BIN
 88787e76e0bf83550e35f8c396082b8a2c458a4d9c4126b13b494dda41f2507d  cache/Ricoh PF - Positive Film.BIN
-2af7ea00ef315923854f08c4daf4c34cf8254e1daa63e7f1e3033b21b8787205  cache/Yuzu Look - Portrait Film.BIN
+2af7ea00ef315923854f08c4daf4c34cf8254e1daa63e7f1e3033b21b8787205  cache/Yuzuki Look - Portrait Film.BIN

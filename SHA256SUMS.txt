@@ -29,4 +29,4 @@ b41550bff997cdc2f4e3bd370cf2d8d313baaf5e06fefd01fad1dfd2ef59fe07  luts/Ricoh BB 
 29ba5b55418cbdb09864ef292e01ef2c241fbd78909fbf98b9fbeab5aaaa9360  luts/Ricoh BW - Hi-Contrast BW.cube
 19aad8f59c7318eb8f72419e507757dfcd1fad762dc4311e6d0439a03734a955  luts/Ricoh NF - Negative Film.cube
 efbbf3853702a8bf938c40b94708ed44197771793d12b90a8aecd244b0d1eb3f  luts/Ricoh PF - Positive Film.cube
-6bad90861ccdb1a0f373b437145cadbb76c598e46f1ad819cab101d7fc3c3854  luts/Yuzu Look - Portrait Film.cube
+277b814ecc3d974e1bde4ead02b19cd57372a07353145723eddd61e4fcabb4df  luts/Yuzuki Look - Portrait Film.cube
