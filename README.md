@@ -1,6 +1,6 @@
 # Canon-R52-Photo-LUTs
 
-一套为 **Canon EOS R5 Mark II（搭配 [R52-Setsuna / CrazyLantern](https://github.com/UUhiteCat/R52-Setsuna) 照片 LUT 插件）** 整理与制作的高精度直出 3D LUT 合集，共收录 **21 款** 经典胶片模拟与电影风格 `.cube` 色表。
+一套为 **Canon EOS R5 Mark II（搭配 [R52-Setsuna / CrazyLantern](https://github.com/yhun960206-yH/R52-Setsuna) 照片 LUT 插件）** 整理与制作的高精度直出 3D LUT 合集，共收录 **21 款** 经典胶片模拟与电影风格 `.cube` 色表。
 
 所有文件均针对相机 **标准（Standard）照片风格 · sRGB · 关闭 HDR PQ** 基准进行直出适配，统一输出为 R52 机内原生支持的 **`33³` 网格**（非 Log LUT），也可直接用于 Lightroom、Photoshop、DaVinci Resolve 等任何支持标准 sRGB `.cube` 的软件。
 
@@ -50,6 +50,22 @@
 | `luts/Cine Teal Orange.cube` | **青橙电影** — 暖橙肤色灯光 + 电影青蓝暗部与天空 | RawTherapee / `cedeber/hald-clut` |
 | `luts/Cine Black Gold.cube` | **黑金电影** — 暖金灯光高光 + 沉稳冷黑灰调，适合夜景建筑 | 本仓库原创调校 |
 | `luts/CineStill 800T Night.cube` | **CineStill 800T 夜景** — 钨丝灯青蓝暗部 + 暖琥珀高光 | 本仓库原创调校 |
+
+---
+
+## 前置条件
+
+在 **Canon EOS R5 Mark II** 机内实时取景与直出 JPEG 中使用本仓库的照片 LUT，必须先满足以下前置条件：
+
+1. **硬件与原厂固件**：相机须为 **Canon EOS R5 Mark II**，原厂固件版本须为 **1.3.2**。
+2. **安装 R52-Setsuna（CrazyLantern）存储卡插件**：
+   - 请先前往 **[R52-Setsuna](https://github.com/yhun960206-yH/R52-Setsuna)**（仓库地址：`https://github.com/yhun960206-yH/R52-Setsuna.git`），按该仓库的安装说明完成插件部署（建议使用官方 Windows 安装助手）：
+     - 准备 exFAT 存储卡并写入完整卡包、设置存储卡启动标记；
+     - 无卡连接电脑开启机身 `BootDisk`（请务必按该仓库文档严格遵循先制卡、后开 BOOT 的顺序，并保留启动区备份）。
+   - 确认相机插入启动卡开机后，在 **照片拍摄菜单第 1 页** 能正常看到 **「照片 LUT」** 选项。
+3. **机内基准设置**：使用本仓库直出 LUT 时，请将机身设为 **照片风格 = 标准（Standard）**、**色彩空间 = sRGB**、**HDR PQ = 关闭**。
+
+> 如仅在电脑端（Lightroom、Photoshop、DaVinci Resolve 等支持标准 sRGB `.cube` 的软件）使用本仓库 LUT，则无需安装上述相机插件。
 
 ---
 
